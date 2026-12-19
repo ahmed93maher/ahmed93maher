@@ -21,7 +21,14 @@ TypeScript, Go and SQL, contributing production code alongside developers.
 - Lead a cross-functional squad of 4 delivering ERP and legal invoicing systems
   (ETA, ZATCA) to 100+ hotels.
 
-**Project**
+**Projects**
+
+[**Cypress BDD Framework**](https://github.com/ahmed93maher/cypress-bdd-framework):
+a Cypress + Cucumber (Gherkin) test framework in TypeScript, against a hotel booking
+app running in Docker. Only the framework layer calls Cypress: page objects build on
+a base class that implements typed contracts for actions and checks, a singleton
+holds the test users, and a decorator waits on the real API call instead of a fixed
+delay.
 
 [**LLM Evaluation Harness**](https://github.com/ahmed93maher/llm-eval-harness):
 a Python test harness for an LLM chatbot, built to learn how to test a system that
