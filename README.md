@@ -1,6 +1,6 @@
 ### Ahmed Maher
 
-**Senior QA Automation Engineer | QA Lead** · Giza, Egypt
+**Senior QA Automation Engineer | QA Lead** · Cairo, Egypt
 
 Automation QA engineer with 8 years building test frameworks for web applications
 and APIs, in Python and TypeScript. Architected a 5,000+ scenario BDD framework that
